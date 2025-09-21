@@ -1,2 +1,2 @@
 # Mask'n'Clip
-
+Mask'n'Clip is a simple browser extension that helps protect your privacy by obfuscating sensitive data in text. It uses tokenization to identify and mask personal information, like emails, phone numbers, or credit card details, making it harder for others to see or steal them. This tool is perfect for anyone who shares text online and wants to keep private info safe without much effort.

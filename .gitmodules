@@ -1,0 +1,3 @@
+[submodule "anonimizator"]
+	path = anonimizator
+	url = git@github.com:Rukopet/anonimizator.git
